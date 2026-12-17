@@ -2,8 +2,7 @@ name: OCHA Media Content
 description: Paragraph types for Media image and video content, using Responsive images, and Media embed in the WYSIWYG
 package: OCHA Media Content
 type: module
-core: 8.x
-core_version_requirement: ^8 || ^9 || ^10
+core_version_requirement: ^9 || ^10 || ^11
 
 # Modules to install.
 install:
